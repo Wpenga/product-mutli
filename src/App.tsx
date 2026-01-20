@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useReactToPrint } from 'react-to-print';
 import CoverPage from './components/CoverPage';
 import ProductOverview from './components/ProductOverview';
 import SpecsPage from './components/SpecsPage';
@@ -8,7 +9,8 @@ import InterfacePage from './components/InterfacePage';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState(0);
-  
+  const printRef = useRef<HTMLDivElement>(null);
+
   const pages = [
     { component: CoverPage, title: '封面' },
     { component: ProductOverview, title: '产品特性' },
@@ -30,6 +32,12 @@ export default function App() {
   };
 
   const CurrentPageComponent = pages[currentPage].component;
+
+  const handlePrint = useReactToPrint({
+    content: () => printRef.current,
+    documentTitle: '产品宣传手册',
+    onAfterPrint: () => console.log('Print completed!'),
+  });
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-100 to-slate-200 py-8 px-4">
@@ -73,14 +81,14 @@ export default function App() {
         </div>
 
         {/* A4 Page Container */}
-        <div className="bg-white shadow-2xl mx-auto" style={{ width: '794px', minHeight: '1123px' }}>
+        <div className="bg-white shadow-2xl mx-auto" style={{ width: '794px', height: '1123px' }}>
           <CurrentPageComponent />
         </div>
 
         {/* Print Button */}
         <div className="mt-6 text-center">
           <button
-            onClick={() => window.print()}
+            onClick={handlePrint}
             className="px-6 py-3 bg-orange-500 text-white rounded-lg shadow-lg hover:bg-orange-600 transition-colors"
           >
             打印手册
@@ -88,18 +96,46 @@ export default function App() {
         </div>
       </div>
 
+      {/* Print Version - All Pages */}
+      <div ref={printRef} className="hidden">
+        {pages.map((page, index) => {
+          const PageComponent = page.component;
+          return (
+            <div key={index} className="bg-white mx-auto mb-4" style={{ width: '794px', height: '1123px', pageBreakAfter: 'always' }}>
+              <PageComponent />
+            </div>
+          );
+        })}
+      </div>
+
       <style>{`
         @media print {
           body {
             margin: 0;
             padding: 0;
+            background-color: white;
           }
-          .max-w-5xl > div:first-child,
-          .max-w-5xl > div:last-child {
+          .hidden {
+            display: block !important;
+          }
+          .min-h-screen {
             display: none;
           }
           .bg-white {
             box-shadow: none !important;
+          }
+          /* 确保A4尺寸正确 */
+          .bg-white.mx-auto {
+            width: 794px !important;
+            height: 1123px !important;
+          }
+          /* 确保所有内容都可见 */
+          * {
+            visibility: visible !important;
+          }
+          /* 移除不必要的边距和填充 */
+          div {
+            page-break-inside: avoid;
           }
         }
       `}</style>

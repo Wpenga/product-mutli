@@ -1,5 +1,4 @@
 import React from 'react';
-import productImage from 'figma:asset/正面1.jpg';
 
 export default function CoverPage() {
   return (
@@ -13,7 +12,7 @@ export default function CoverPage() {
         <div className="pt-16 px-16">
           <div className="flex items-center justify-between mb-8">
             <div>
-              <h1 className="text-5xl mb-2" style={{ color: '#1E40AF' }}>移动指挥箱</h1>
+              <h1 className="text-5xl mb-2" style={{ color: '#1E40AF' }}>国产飞腾半加固笔记本</h1>
               <div className="h-1 w-32 bg-gradient-to-r from-blue-600 to-blue-400"></div>
             </div>
             <div className="flex gap-3">
@@ -29,8 +28,8 @@ export default function CoverPage() {
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-indigo-400/20 blur-3xl"></div>
             <img 
-              src={productImage} 
-              alt="DP-9000-2U 便携式移动指挥箱" 
+              src="../../docs/正视图.jpg" 
+              alt="国产飞腾半加固笔记本 EPG-3000M" 
               className="relative z-10 w-full max-w-2xl drop-shadow-2xl"
             />
           </div>
@@ -39,26 +38,30 @@ export default function CoverPage() {
         {/* Product Title */}
         <div className="px-16 pb-16">
           <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white px-8 py-6 rounded-2xl shadow-xl">
-            <h2 className="text-4xl mb-2">DP-9000-2U 便携式移动指挥箱</h2>
-            <p className="text-xl opacity-90">Portable Mobile Command Box</p>
+            <h2 className="text-4xl mb-2">EPG-3000M 国产飞腾半加固笔记本</h2>
+            <p className="text-xl opacity-90">Domestic FT Semi-ruggedized Laptop</p>
           </div>
           
           {/* Key Features */}
-          <div className="grid grid-cols-4 gap-4 mt-8">
+          <div className="grid grid-cols-5 gap-4 mt-8">
             <div className="text-center p-4 bg-white rounded-xl shadow-md border-2 border-blue-100">
-              <div className="text-3xl mb-1">3屏</div>
-              <div className="text-sm text-slate-600">高亮显示</div>
+              <div className="text-2xl mb-1">飞腾D3000M</div>
+              <div className="text-sm text-slate-600">8核处理器</div>
             </div>
             <div className="text-center p-4 bg-white rounded-xl shadow-md border-2 border-indigo-100">
-              <div className="text-3xl mb-1">i7</div>
-              <div className="text-sm text-slate-600">强劲性能</div>
+              <div className="text-2xl mb-1">国产系统</div>
+              <div className="text-sm text-slate-600">银河麒麟、UOS</div>
             </div>
             <div className="text-center p-4 bg-white rounded-xl shadow-md border-2 border-slate-100">
-              <div className="text-3xl mb-1">5G</div>
-              <div className="text-sm text-slate-600">无线通信</div>
+              <div className="text-2xl mb-1">GPS/北斗</div>
+              <div className="text-sm text-slate-600">GLONASS</div>
             </div>
             <div className="text-center p-4 bg-white rounded-xl shadow-md border-2 border-purple-100">
-              <div className="text-3xl mb-1">4小时</div>
+              <div className="text-2xl mb-1">IP65</div>
+              <div className="text-sm text-slate-600">防护等级</div>
+            </div>
+            <div className="text-center p-4 bg-white rounded-xl shadow-md border-2 border-green-100">
+              <div className="text-2xl mb-1">6小时</div>
               <div className="text-sm text-slate-600">续航时间</div>
             </div>
           </div>
@@ -73,7 +76,7 @@ export default function CoverPage() {
             <p className="text-xs opacity-50">Professional Product Brochure</p>
           </div>
           <div className="text-right">
-            <p className="text-sm">2025版</p>
+            <p className="text-sm">2026版</p>
             <p className="text-xs opacity-50">第 1 页</p>
           </div>
         </div>
