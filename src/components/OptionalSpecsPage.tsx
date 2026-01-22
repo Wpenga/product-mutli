@@ -2,29 +2,32 @@ import React from 'react';
 
 export default function OptionalSpecsPage() {
   const optionalSpecs = [
-    { category: '系统升级', items: [
-      '正版 银河麒麟桌面版V10'
-    ]},
-    { category: '摄像头', items: [
-      '200W像素摄像头'
-    ]},
     { category: '存储扩展', items: [
-      '2T 2.5寸固态硬盘（支持7mm厚度硬盘）'
+      '2TB SSD 存储升级'
     ]},
-    { category: '显示选项', items: [
-      '高亮显示',
-      '触控屏幕'
+    { category: '网络模块', items: [
+      '5G 网络模块扩展',
+      // '卫星通信模块（可选）'
     ]},
-    { category: '网络', items: [
-      'WIFI&蓝牙'
+    // { category: '电源系统', items: [
+    //   '备用电池包',
+    //   // '太阳能充电板（可选）'
+    // ]},
+    // { category: '显示选项', items: [
+    //   '更高亮度显示屏（1500 nits）',
+    //   '防眩光屏幕保护膜'
+    // ]},
+    { category: '音频系统', items: [
+      '专业会议麦克风',
+      '便携式扩音器'
     ]},
     { category: '定制服务', items: [
       '开机LOGO定制（支持格式：BMP/PNG；分辨率：1920×1080）',
-      '机身LOGO定制（丝印/金属标贴，尺寸：30×10mm标准）',
-      '产品铭牌定制（材质：金属/PVC/亚克力，尺寸：50×30mm）',
-      '包装定制（定制说明书，MOQ：10pcs）',
+      '机身LOGO定制（丝印/金属标贴）',
+      '产品铭牌定制（材质：金属/PVC/亚克力）',
+      '包装定制（定制说明书）',
       '定制附件包',
-      '颜色定制（黑色/银色）'
+      '颜色定制'
     ]}
   ];
 
@@ -64,9 +67,9 @@ export default function OptionalSpecsPage() {
       <div className="px-12 py-6 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-sm mb-1">国产飞腾半加固笔记本</p>
+            <p className="text-sm mb-1">便携移动应急指挥箱</p>
             <p className="text-xs opacity-75">
-              EPG-3000M 选配项
+              DP-1000V 选配项
             </p>
           </div>
           <div className="text-right">

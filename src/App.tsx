@@ -15,7 +15,7 @@ export default function App() {
     { component: CoverPage, title: '封面' },
     { component: ProductOverview, title: '产品特性' },
     { component: SpecsPage, title: '规格参数' },
-    { component: OptionalSpecsPage, title: '选配项' },
+    // { component: OptionalSpecsPage, title: '选配项' },
     { component: InterfacePage, title: '接口说明' }
   ];
 

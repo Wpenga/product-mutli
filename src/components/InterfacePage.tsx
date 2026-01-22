@@ -1,13 +1,13 @@
 import React from "react";
-import {
-  Usb,
-  Wifi,
-  Speaker,
-  Camera,
-  Monitor,
-  Cable,
-  Laptop,
-  Smartphone
+import { 
+  Usb, 
+  Monitor, 
+  Speaker, 
+  Cable, 
+  Wifi, 
+  Smartphone, 
+  Laptop, 
+  Camera 
 } from "lucide-react";
 
 export default function InterfacePage() {
@@ -16,121 +16,153 @@ export default function InterfacePage() {
       title: "USB接口",
       icon: Usb,
       color: "from-blue-500 to-blue-600",
-      description: "2×USB 3.0 Type-A，2×USB 2.0 Type A",
+      description: "1×USB 2.0",
     },
     {
-      title: "HDMI接口",
-      icon: Cable,
+      title: "显示接口",
+      icon: Monitor,
       color: "from-indigo-500 to-indigo-600",
-      description: "1×HDMI 输出接口，支持外接显示器",
+      description: "1×HDMI 输入\n2×HDMI 输出",
     },
     {
       title: "音频接口",
       icon: Speaker,
       color: "from-green-500 to-green-600",
-      description: "1×Mic&Line-out（3.5mm二合一接口）",
+      description: "1×3.5mm in\n1×卡农接口\n1×3.5mm out",
     },
     {
-      title: "串口",
+      title: "RS232串口",
       icon: Cable,
       color: "from-emerald-500 to-emerald-600",
-      description: "1×RS232串口，支持串口设备连接",
+      description: "1×RS232控制接口",
     },
     {
       title: "网络接口",
       icon: Wifi,
       color: "from-orange-500 to-orange-600",
-      description: "2×RJ45 LAN 10M/100M/1000M 自适应以太网口",
+      description: "2×RJ45 LAN \n1×RJ45 WAN",
     },
     {
-      title: "SIM卡槽",
+      title: "SIM卡座",
       icon: Smartphone,
       color: "from-cyan-500 to-cyan-600",
-      description: "支持4G/5G模块扩展",
+      description: "4×SIM卡座（2路备用）",
     },
     {
-      title: "M.2插槽",
+      title: "电源接口",
       icon: Laptop,
       color: "from-red-500 to-red-600",
-      description: "用于扩展存储或功能模块",
-    },
-    {
-      title: "内部RS232",
-      icon: Cable,
-      color: "from-pink-500 to-pink-600",
-      description: "3×RS232接口，用于内部连接",
-    },
-    {
-      title: "GPS天线接口",
-      icon: Smartphone,
-      color: "from-purple-500 to-purple-600",
-      description: "预留GPS/北斗/GLONASS天线位置",
+      description: "1×DCIN",
     },
     {
       title: "显示屏",
       icon: Monitor,
       color: "from-violet-500 to-violet-600",
-      description: "15.6英寸FHD (1920×1080)，300 nits",
-    },
-    {
-      title: "工业键盘",
-      icon: Laptop,
-      color: "from-teal-500 to-teal-600",
-      description: "工业级键盘，多点触控/防水设计触控板",
+      description: "15.6英寸FHD (1920×1080)，\n1000 nits高亮屏",
     },
     {
       title: "摄像头",
       icon: Camera,
       color: "from-amber-500 to-amber-600",
-      description: "可选200W像素摄像头",
+      description: "内置1080P 摄像头",
+    },
+    {
+      title: "音频矩阵",
+      icon: Speaker,
+      color: "from-purple-500 to-purple-600",
+      description: "内置音频矩阵，4进4出",
+    },
+    {
+      title: "视频会议",
+      icon: Camera,
+      color: "from-teal-500 to-teal-600",
+      description: "内置中兴视频会议终端，\n支持SIP和H.323协议",
+    },
+    {
+      title: "北斗定位",
+      icon: Smartphone,
+      color: "from-amber-500 to-amber-600",
+      description: "单北斗定位，精准导航",
     },
   ];
 
   const keyFeatures = [
-    "IP65防护等级，防尘防水",
-    "飞腾D3000M/8核处理器",
-    "支持国产银河麒麟、UOS系统",
-    "板载GPS/北斗/GLONASS模块",
-    "14.8V/10400mAh大容量电池",
-    "工业级设计，适应恶劣环境"
+    "IP67防护等级，防尘防水",
+    "intel i7处理器，16G内存",
+    "内置中兴视频会议终端",
+    "内置音频矩阵，4进4出",
+    "内置25000mAh大容量电池，续航7小时",
+    "5G网络，具备无线AP功能",
+    "专业应急指挥平台，集成多系统"
   ];
 
   return (
-    <div className="h-full flex flex-col">
+    <div className="h-full flex flex-col relative overflow-hidden">
       {/* Header */}
-      <div className="bg-gradient-to-r from-slate-700 to-slate-600 text-white px-12 py-8">
+      <div className="bg-gradient-to-r from-slate-800 to-slate-700 text-white px-12 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-4xl mb-2">接口与功能</h1>
-            <p className="text-lg opacity-90">
-              Interfaces & Functions
-            </p>
+            <h1 className="text-3xl font-bold">接口与功能</h1>
+            <p className="text-lg opacity-90">Interfaces & Functions</p>
           </div>
-          <div className="text-6xl opacity-20">05</div>
+          <div className="text-5xl opacity-20 font-bold">04</div>
         </div>
       </div>
 
       {/* Content */}
       <div className="flex-1 px-12 py-6">
-        <div className="grid grid-cols-2 gap-6 h-full">
-          {/* Left Column - Product Image & Key Highlights */}
-          <div className="flex flex-col gap-6">
-            <div className="bg-gradient-to-br from-slate-50 to-blue-50 rounded-2xl p-6 flex-1 flex flex-col">
-              <h2 className="text-2xl mb-4 text-center">
-                产品外观
-              </h2>
-              <div className="flex-1 flex items-center justify-center">
+        <div className="grid grid-cols-2 gap-6">
+          {/* Left Column - Product Image */}
+          <div className="flex flex-col gap-4">
+            <div className="bg-blue-50 rounded-xl shadow border border-blue-200 p-6 hidden">
+              <h2 className="text-xl font-semibold mb-4 text-center">产品外观</h2>
+              <div className="relative">
                 <img
-                  src="../../docs/正视图.jpg"
-                  alt="EPG-3000M 接口说明"
-                  className="w-full max-w-lg drop-shadow-xl"
+                  src="../../docs/S288/imgs/C面.png"
+                  alt="DP-1000V 便携移动应急指挥箱接口说明"
+                  className="w-full h-64 object-contain"
                 />
+                {/* 红色边框标注 */}
+                <div className="absolute inset-4 border-2 border-red-500 rounded-lg"></div>
+                {/* 红色箭头 */}
+                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-0 h-0 border-l-8 border-r-8 border-b-16 border-transparent border-b-red-500"></div>
               </div>
             </div>
 
-            {/* Key Highlights */}
-            <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-xl p-6 shadow-lg">
-              <h3 className="text-xl mb-3">核心亮点</h3>
+            {/* 视频会议和北斗定位 */}
+            <div className="grid grid-cols-2 gap-3">
+              {/* 视频会议 */}
+              <div className="bg-blue-50 rounded-lg shadow-sm border border-blue-200 p-4 hover:shadow-md transition-shadow">
+                <div className="flex items-start gap-3">
+                  <div className="p-2 rounded-lg bg-gradient-to-br from-teal-500 to-teal-600 text-white shrink-0">
+                    <Camera className="w-5 h-5" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-sm font-semibold mb-1">视频会议</h3>
+                    <p className="text-xs text-slate-600 leading-snug whitespace-pre-line">内置中兴视频会议终端，支持SIP和H.323协议</p>
+                  </div>
+                </div>
+              </div>
+              {/* 北斗定位 */}
+              <div className="bg-blue-50 rounded-lg shadow-sm border border-blue-200 p-4 hover:shadow-md transition-shadow">
+                <div className="flex items-start gap-3">
+                  <div className="p-2 rounded-lg bg-gradient-to-br from-amber-500 to-amber-600 text-white shrink-0">
+                    <Smartphone className="w-5 h-5" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-sm font-semibold mb-1">北斗定位</h3>
+                    <p className="text-xs text-slate-600 leading-snug whitespace-pre-line">单北斗定位，精准导航</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Core Highlights - Now with red arrow pointing to it */}
+            <div className="relative bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-xl shadow-lg p-5">
+              {/* Red arrow */}
+              <div className="absolute -right-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-8 border-b-8 border-l-16 border-transparent border-l-red-500"></div>
+              
+              <h3 className="text-xl font-bold mb-3">核心亮点</h3>
               <div className="grid grid-cols-1 gap-2 text-sm">
                 {keyFeatures.map((feature, index) => (
                   <div key={index} className="flex items-center gap-2">
@@ -144,26 +176,21 @@ export default function InterfacePage() {
 
           {/* Right Column - Interface Details */}
           <div className="flex flex-col">
-            <h2 className="text-2xl mb-4">接口功能详解</h2>
+            <h2 className="text-xl font-semibold mb-4">接口功能详解</h2>
             <div className="grid grid-cols-2 gap-3 flex-1 content-start">
-              {interfacePoints.map((item, index) => (
+              {/* 前面10个接口 */}
+              {interfacePoints.slice(0, 10).map((item, index) => (
                 <div
                   key={index}
-                  className="bg-white rounded-xl shadow-md border border-slate-100 p-4 hover:shadow-lg transition-all hover:-translate-y-1"
+                  className="bg-blue-50 rounded-lg shadow-sm border border-blue-200 p-4 hover:shadow-md transition-shadow"
                 >
                   <div className="flex items-start gap-3">
-                    <div
-                      className={`p-2 rounded-lg bg-gradient-to-br ${item.color} text-white shrink-0`}
-                    >
-                      <item.icon className="w-4 h-4" />
+                    <div className={`p-2 rounded-lg bg-gradient-to-br ${item.color} text-white shrink-0`}>
+                      <item.icon className="w-5 h-5" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h3 className="text-sm mb-1">
-                        {item.title}
-                      </h3>
-                      <p className="text-xs text-slate-600 leading-relaxed">
-                        {item.description}
-                      </p>
+                      <h3 className="text-sm font-semibold mb-1">{item.title}</h3>
+                      <p className="text-xs text-slate-600 leading-snug whitespace-pre-line">{item.description}</p>
                     </div>
                   </div>
                 </div>
@@ -174,17 +201,15 @@ export default function InterfacePage() {
       </div>
 
       {/* Footer */}
-      <div className="px-12 py-6 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
+      <div className="px-12 py-4 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-sm mb-1">国产飞腾半加固笔记本</p>
-            <p className="text-xs opacity-75">
-              EPG-3000M 接口与功能
-            </p>
+            <p className="text-sm">便携移动应急指挥箱</p>
+            <p className="text-xs opacity-75">DP-1000V 接口与功能</p>
           </div>
           <div className="text-right">
             <p className="text-sm">感谢阅读</p>
-            <p className="text-xs opacity-75">第 5 页</p>
+            <p className="text-xs opacity-75">第 4 页</p>
           </div>
         </div>
       </div>
