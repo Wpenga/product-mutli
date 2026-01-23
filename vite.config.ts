@@ -51,11 +51,12 @@
       },
     },
     build: {
-      target: 'esnext',
-      outDir: 'dist',
-    },
-    server: {
-      port: 3000,
-      open: true,
-    },
+    target: 'esnext',
+    outDir: 'dist',
+    assetsDir: 'assets',
+  },
+  server: {
+    port: 3000,
+    open: true,
+  },
   });
