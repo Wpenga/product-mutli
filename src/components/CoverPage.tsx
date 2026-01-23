@@ -1,24 +1,25 @@
 import React from 'react';
+import coverImage from '@/assets/front-view.png';
 
 export default function CoverPage() {
   const keyFeatures = [
-    { icon: 'ğŸ–¥ï¸', title: 'intel i7', subtitle: 'é«˜æ€§èƒ½å¤„ç†å™¨' },
-    { icon: 'ğŸ“º', title: '15.6è‹±å¯¸', subtitle: '1000 nitsé«˜äº®å±' },
-    { icon: 'ğŸ¥', title: 'ä¸­å…´è§†é¢‘ä¼šè®®', subtitle: 'æ”¯æŒSIP/H.323' },
-    { icon: 'ğŸ›¡ï¸', title: 'IP67', subtitle: 'é˜²æŠ¤ç­‰çº§' },
-    { icon: 'ğŸ”‹', title: '25000mAhç”µæ± ', subtitle: '7å°æ—¶ç»­èˆª' },
-    { icon: 'ğŸ”Š', title: 'éŸ³é¢‘çŸ©é˜µ', subtitle: '4è¿›4å‡º' },
-    { icon: 'ğŸ“', title: 'åŒ—æ–—å®šä½', subtitle: 'ç²¾å‡†å¯¼èˆª' },
-    { icon: 'ğŸ“¶', title: '5Gç½‘ç»œ', subtitle: 'æ— çº¿APåŠŸèƒ½' },
+    { icon: '??', title: 'intel i7', subtitle: '¸ßĞÔÄÜ´¦ÀíÆ÷' },
+    { icon: '?', title: '15.6Ó¢´ç', subtitle: '1000 nits¸ßÁÁÆÁ' },
+    { icon: '?', title: 'ÖĞĞËÊÓÆµ»áÒé', subtitle: 'Ö§³ÖSIP/H.323' },
+    { icon: '??', title: 'IP67', subtitle: '·À»¤µÈ¼¶' },
+    { icon: '?', title: '25000mAhµç³Ø', subtitle: '7Ğ¡Ê±Ğøº½' },
+    { icon: '?', title: 'ÒôÆµ¾ØÕó', subtitle: '4½ø4³ö' },
+    { icon: '?', title: '±±¶·¶¨Î»', subtitle: '¾«×¼µ¼º½' },
+    { icon: '?', title: '5GÍøÂç', subtitle: 'ÎŞÏßAP¹¦ÄÜ' },
   ];
 
   return (
     <div className="h-full flex flex-col relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-slate-50">
-      {/* é¡¶éƒ¨æ ‡é¢˜åŒºåŸŸ */}
+      {/* ¶¥²¿±êÌâÇøÓò */}
       <div className="px-12 pt-10 pb-6">
         <div className="flex items-center justify-between">
           <div>
-            {/* <h1 className="text-4xl font-bold text-blue-900 mb-2">ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®±</h1> */}
+            {/* <h1 className="text-4xl font-bold text-blue-900 mb-2">±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä</h1> */}
             <div className="h-1 w-24 bg-blue-600"></div>
           </div>
           {/* <div className="flex gap-4">
@@ -29,14 +30,14 @@ export default function CoverPage() {
         </div>
       </div>
 
-      {/* ä¸­é—´å†…å®¹åŒºåŸŸ */}
+      {/* ÖĞ¼äÄÚÈİÇøÓò */}
       <div className="flex-1 flex flex-col px-12" style={{ margin: '50px 0' }}>
-        {/* äº§å“å›¾ç‰‡ */}
+        {/* ²úÆ·Í¼Æ¬ */}
         <div className="flex justify-center py-6">
           <div className="relative bg-white rounded-xl p-6 shadow-lg border border-slate-200">
             <img 
-              src="../../docs/S288/imgs/å®ç‰©å›¾æ­£.png" 
-              alt="ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®± DP-1000V" 
+              src={coverImage} 
+              alt="±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä DP-1000V" 
               width="400" 
               height="300"
               className="object-contain"
@@ -44,15 +45,15 @@ export default function CoverPage() {
           </div>
         </div>
 
-        {/* äº§å“æ ‡é¢˜ */}
+        {/* ²úÆ·±êÌâ */}
         <div className="text-center mb-6">
           <div className="inline-block bg-gradient-to-r from-blue-600 to-blue-500 text-white px-10 py-4 rounded-xl shadow-lg">
             <h2 className="text-3xl font-bold">DP-1000V</h2>
-            <p className="text-lg opacity-90">ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®±</p>
+            <p className="text-lg opacity-90">±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä</p>
           </div>
         </div>
 
-        {/* å…³é”®ç‰¹æ€§å¡ç‰‡ */}
+        {/* ¹Ø¼üÌØĞÔ¿¨Æ¬ */}
         <div className="grid grid-cols-4 gap-3 mb-6">
           {keyFeatures.map((feature, index) => (
             <div 
@@ -73,16 +74,16 @@ export default function CoverPage() {
         </div>
       </div>
 
-      {/* åº•éƒ¨ä¿¡æ¯ */}
+      {/* µ×²¿ĞÅÏ¢ */}
       <div className="px-12 py-4 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-sm">äº§å“å®£ä¼ æ‰‹å†Œ</p>
+            <p className="text-sm">²úÆ·Ğû´«ÊÖ²á</p>
             <p className="text-xs opacity-50">Professional Product Brochure</p>
           </div>
           <div className="text-right">
-            <p className="text-sm">ä¸“ä¸šæŒ‡æŒ¥ç®±</p>
-            <p className="text-xs opacity-50">ç¬¬ 1 é¡µ</p>
+            <p className="text-sm">×¨ÒµÖ¸»ÓÏä</p>
+            <p className="text-xs opacity-50">µÚ 1 Ò³</p>
           </div>
         </div>
       </div>

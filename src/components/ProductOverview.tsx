@@ -1,94 +1,95 @@
 import React from 'react';
 import { Cpu, Shield, Wifi, Battery, MapPin, Video, Mic, Monitor } from 'lucide-react';
+import bSideImage from '@/assets/side-b.png';
 
 export default function ProductOverview() {
   const features = [
     {
       icon: Cpu,
-      title: 'é«˜æ€§èƒ½å¤„ç†å™¨',
-      // subtitle: 'å¼ºåŠ²è®¡ç®—',
+      title: '¸ßĞÔÄÜ´¦ÀíÆ÷',
+      // subtitle: 'Ç¿¾¢¼ÆËã',
       color: 'from-blue-500 to-blue-600',
       items: [
-        'intel i7å¤„ç†å™¨ï¼Œæ€§èƒ½å¼ºåŠ²',
-        '16Gå†…å­˜ï¼Œå¤šä»»åŠ¡å¤„ç†æµç•…',
-        '1TB SSDé«˜é€Ÿå­˜å‚¨'
+        'intel i7´¦ÀíÆ÷£¬ĞÔÄÜÇ¿¾¢',
+        '16GÄÚ´æ£¬¶àÈÎÎñ´¦ÀíÁ÷³©',
+        '1TB SSD¸ßËÙ´æ´¢'
       ]
     },
     {
       icon: Monitor,
-      title: 'é«˜æ¸…é«˜äº®æ˜¾ç¤º',
-      // subtitle: 'æ¸…æ™°å¯è§†',
+      title: '¸ßÇå¸ßÁÁÏÔÊ¾',
+      // subtitle: 'ÇåÎú¿ÉÊÓ',
       color: 'from-orange-500 to-orange-600',
       items: [
-        '15.6è‹±å¯¸FHD (1920Ã—1080)',
-        '1000 nitsé«˜äº®åº¦ï¼Œé˜³å…‰ä¸‹å¯è§†',
-        // 'é›†æˆæ˜¾å¡'
+        '15.6Ó¢´çFHD (1920¡Á1080)',
+        '1000 nits¸ßÁÁ¶È£¬Ñô¹âÏÂ¿ÉÊÓ',
+        // '¼¯³ÉÏÔ¿¨'
       ]
     },
     {
       icon: Video,
-      title: 'ä¸­å…´è§†é¢‘ä¼šè®®',
-      // subtitle: 'è¿œç¨‹åä½œ',
+      title: 'ÖĞĞËÊÓÆµ»áÒé',
+      // subtitle: 'Ô¶³ÌĞ­×÷',
       color: 'from-green-500 to-green-600',
       items: [
-        'å†…ç½®ä¸­å…´è§†é¢‘ä¼šè®®ç»ˆç«¯',
-        'æ”¯æŒSIPå’ŒH.323åè®®',
-        // 'å¯æ¥å…¥åä¸ºã€ä¸­å…´ç­‰å“ç‰ŒMCU'
+        'ÄÚÖÃÖĞĞËÊÓÆµ»áÒéÖÕ¶Ë',
+        'Ö§³ÖSIPºÍH.323Ğ­Òé',
+        // '¿É½ÓÈë»ªÎª¡¢ÖĞĞËµÈÆ·ÅÆMCU'
       ]
     },
     {
       icon: Mic,
-      title: 'éŸ³é¢‘çŸ©é˜µç³»ç»Ÿ',
-      // subtitle: 'ä¸“ä¸šéŸ³è´¨',
+      title: 'ÒôÆµ¾ØÕóÏµÍ³',
+      // subtitle: '×¨ÒµÒôÖÊ',
       color: 'from-purple-500 to-purple-600',
       items: [
-        'å†…ç½®éŸ³é¢‘çŸ©é˜µ',
-        // // 'æ”¯æŒä¼šè®®æ¨¡å¼ã€PCæ¨¡å¼åˆ‡æ¢',
-        '1Ã—3.5mmè¾“å…¥ã€å¡å†œå£'
+        'ÄÚÖÃÒôÆµ¾ØÕó',
+        // // 'Ö§³Ö»áÒéÄ£Ê½¡¢PCÄ£Ê½ÇĞ»»',
+        '1¡Á3.5mmÊäÈë¡¢¿¨Å©¿Ú'
       ]
     },
     {
       icon: MapPin,
-      title: 'åŒ—æ–—å®šä½ç³»ç»Ÿ',
-      // subtitle: 'ç²¾å‡†å¯¼èˆª',
+      title: '±±¶·¶¨Î»ÏµÍ³',
+      // subtitle: '¾«×¼µ¼º½',
       color: 'from-red-500 to-red-600',
       items: [
-        'å•åŒ—æ–—å®šä½ï¼Œç²¾å‡†å¯¼èˆª',
-        'å†…ç½®1080Pæ‘„åƒå¤´',
-        // 'é€‚ç”¨äºæˆ·å¤–åº”æ€¥æŒ‡æŒ¥åœºæ™¯'
+        'µ¥±±¶·¶¨Î»£¬¾«×¼µ¼º½',
+        'ÄÚÖÃ1080PÉãÏñÍ·',
+        // 'ÊÊÓÃÓÚ»§ÍâÓ¦¼±Ö¸»Ó³¡¾°'
       ]
     },
     {
       icon: Wifi,
-      title: 'å¤šç½‘ç»œè¿æ¥',
-      // subtitle: 'å…¨é¢è¦†ç›–',
+      title: '¶àÍøÂçÁ¬½Ó',
+      // subtitle: 'È«Ãæ¸²¸Ç',
       color: 'from-indigo-500 to-indigo-600',
       items: [
-        '2Ã—RJ45 LAN + 1Ã—RJ45 WAN',
-        'WIFIæ— çº¿è¿æ¥',
-        '5Gç½‘ç»œï¼Œå…·å¤‡æ— çº¿APåŠŸèƒ½'
+        '2¡ÁRJ45 LAN + 1¡ÁRJ45 WAN',
+        'WIFIÎŞÏßÁ¬½Ó',
+        '5GÍøÂç£¬¾ß±¸ÎŞÏßAP¹¦ÄÜ'
       ]
     },
     {
       icon: Shield,
-      title: 'åŠ å›ºé˜²æŠ¤è®¾è®¡',
-      // subtitle: 'è€ç”¨å¯é ',
+      title: '¼Ó¹Ì·À»¤Éè¼Æ',
+      // subtitle: 'ÄÍÓÃ¿É¿¿',
       color: 'from-teal-500 to-teal-600',
       items: [
-        'IP67é˜²æŠ¤ç­‰çº§ï¼Œé˜²å°˜é˜²æ°´',
-        // 'å·¥ä½œæ¸©åº¦ï¼š-10â„ƒ ~ +50â„ƒ',
-        // 'å°ºå¯¸ï¼š466.9Ã—371.4Ã—174.9mm'
+        'IP67·À»¤µÈ¼¶£¬·À³¾·ÀË®',
+        // '¹¤×÷ÎÂ¶È£º-10¡æ ~ +50¡æ',
+        // '³ß´ç£º466.9¡Á371.4¡Á174.9mm'
       ]
     },
     {
       icon: Battery,
-      title: 'æŒä¹…ç»­èˆªèƒ½åŠ›',
-      // subtitle: 'é•¿æ—¶å·¥ä½œ',
+      title: '³Ö¾ÃĞøº½ÄÜÁ¦',
+      // subtitle: '³¤Ê±¹¤×÷',
       color: 'from-amber-500 to-amber-600',
       items: [
         'AC 220V/DC 12V',
-        'å†…ç½®25000mAhç”µæ± ï¼Œç»­èˆª7å°æ—¶',
-        'æ»¡è¶³åº”æ€¥éœ€æ±‚'
+        'ÄÚÖÃ25000mAhµç³Ø£¬Ğøº½7Ğ¡Ê±',
+        'Âú×ãÓ¦¼±ĞèÇó'
       ]
     }
   ];
@@ -99,8 +100,8 @@ export default function ProductOverview() {
       <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white px-12 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-3xl font-bold">DP-1000V ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®±</h1>
-            <p className="text-lg opacity-90">äº§å“ç‰¹æ€§æ¦‚è§ˆ</p>
+            <h1 className="text-3xl font-bold">DP-1000V ±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä</h1>
+            <p className="text-lg opacity-90">²úÆ·ÌØĞÔ¸ÅÀÀ</p>
           </div>
           <div className="text-5xl opacity-20 font-bold">02</div>
         </div>
@@ -113,8 +114,8 @@ export default function ProductOverview() {
           <div className="col-span-4">
             <div className="bg-white rounded-xl py-1 px-6 shadow border border-slate-150 mb-4 h-full">
               <img 
-                src="../../docs/S288/imgs/Bé¢.png" 
-                alt="ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®±" 
+                src={bSideImage} 
+                alt="±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä" 
                 className="mx-auto object-contain"
                 width="300" 
                 height="350"
@@ -125,8 +126,8 @@ export default function ProductOverview() {
           {/* Middle Column - Description */}
           <div className="col-span-4">
             <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white p-5 rounded-xl shadow h-full flex flex-col justify-center">
-              <h3 className="text-xl font-bold mb-2">ä¸“ä¸šåº”æ€¥æŒ‡æŒ¥å¹³å°</h3>
-              <p className="text-sm opacity-90">é›†æˆè§†é¢‘ä¼šè®®ã€éŸ³é¢‘çŸ©é˜µã€å¤šç½‘ç»œè¿æ¥ï¼Œä¸ºåº”æ€¥æŒ‡æŒ¥æä¾›å…¨æ–¹ä½è§£å†³æ–¹æ¡ˆ</p>
+              <h3 className="text-xl font-bold mb-2">×¨ÒµÓ¦¼±Ö¸»ÓÆ½Ì¨</h3>
+              <p className="text-sm opacity-90">¼¯³ÉÊÓÆµ»áÒé¡¢ÒôÆµ¾ØÕó¡¢¶àÍøÂçÁ¬½Ó£¬ÎªÓ¦¼±Ö¸»ÓÌá¹©È«·½Î»½â¾ö·½°¸</p>
             </div>
           </div>
 
@@ -148,7 +149,7 @@ export default function ProductOverview() {
                   <ul className="space-y-0.5">
                     {features[0].items.map((item, idx) => (
                       <li key={idx} className="text-xs text-slate-600 leading-snug flex items-start gap-1">
-                        <span className="text-orange-500 mt-0.5">â€¢</span>
+                        <span className="text-orange-500 mt-0.5">?</span>
                         <span className="flex-1">{item}</span>
                       </li>
                     ))}
@@ -177,7 +178,7 @@ export default function ProductOverview() {
                     <ul className="space-y-0.5">
                       {feature.items.map((item, idx) => (
                         <li key={idx} className="text-xs text-slate-600 leading-snug flex items-start gap-1">
-                          <span className="text-orange-500 mt-0.5">â€¢</span>
+                          <span className="text-orange-500 mt-0.5">?</span>
                           <span className="flex-1">{item}</span>
                         </li>
                       ))}
@@ -194,12 +195,12 @@ export default function ProductOverview() {
       <div className="px-12 py-4 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-sm">ä¾¿æºç§»åŠ¨åº”æ€¥æŒ‡æŒ¥ç®±</p>
-            <p className="text-xs opacity-75">DP-1000V äº§å“ç‰¹æ€§</p>
+            <p className="text-sm">±ãĞ¯ÒÆ¶¯Ó¦¼±Ö¸»ÓÏä</p>
+            <p className="text-xs opacity-75">DP-1000V ²úÆ·ÌØĞÔ</p>
           </div>
           <div className="text-right">
-            <p className="text-sm">ä¸“ä¸šåº”æ€¥æŒ‡æŒ¥</p>
-            <p className="text-xs opacity-75">ç¬¬ 2 é¡µ</p>
+            <p className="text-sm">×¨ÒµÓ¦¼±Ö¸»Ó</p>
+            <p className="text-xs opacity-75">µÚ 2 Ò³</p>
           </div>
         </div>
       </div>
