@@ -21,11 +21,11 @@ export default function CoverPage() {
             {/* <h1 className="text-4xl font-bold text-blue-900 mb-2">便携移动应急指挥箱</h1> */}
             <div className="h-1 w-24 bg-blue-600"></div>
           </div>
-          <div className="flex gap-4">
+          {/* <div className="flex gap-4">
             <div className="w-10 h-10 rounded-full bg-blue-100 border-2 border-blue-400"></div>
             <div className="w-10 h-10 rounded-full bg-slate-100 border-2 border-slate-400"></div>
             <div className="w-10 h-10 rounded-full bg-indigo-100 border-2 border-indigo-400"></div>
-          </div>
+          </div> */}
         </div>
       </div>
 

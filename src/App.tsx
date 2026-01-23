@@ -14,11 +14,11 @@ export default function App() {
   const pageRef = useRef<HTMLDivElement>(null);
 
   const pages = [
-    { component: CoverPage, title: '·âÃæ' },
-    { component: ProductOverview, title: '²úÆ·ÌØĞÔ' },
-    { component: SpecsPage, title: '¹æ¸ñ²ÎÊı' },
-    // { component: OptionalSpecsPage, title: 'Ñ¡ÅäÏî' },
-    { component: InterfacePage, title: '½Ó¿ÚËµÃ÷' }
+    { component: CoverPage, title: 'å°é¢' },
+    { component: ProductOverview, title: 'äº§å“ç‰¹æ€§' },
+    { component: SpecsPage, title: 'è§„æ ¼å‚æ•°' },
+    // { component: OptionalSpecsPage, title: 'é€‰é…é¡¹' },
+    { component: InterfacePage, title: 'æ¥å£è¯´æ˜' }
   ];
 
   const nextPage = () => {
@@ -37,36 +37,36 @@ export default function App() {
 
   const handlePrint = useReactToPrint({
     content: () => printRef.current,
-    documentTitle: '²úÆ·Ğû´«ÊÖ²á',
+    documentTitle: 'äº§å“å®£ä¼ æ‰‹å†Œ',
     onAfterPrint: () => console.log('Print completed!'),
   });
 
   const saveAsImage = async () => {
     if (pageRef.current) {
       try {
-        // ´´½¨Ò»¸öÁÙÊ±µÄ¸ß·Ö±æÂÊ»­²¼
+        // åˆ›å»ºä¸€ä¸ªä¸´æ—¶çš„é«˜åˆ†è¾¨ç‡ç”»å¸ƒ
         const canvas = await html2canvas(pageRef.current, {
-          scale: 2, // Ìá¸ß·Ö±æÂÊ
-          useCORS: true, // ÔÊĞí¿çÓòÍ¼Æ¬
-          backgroundColor: '#ffffff', // ÉèÖÃ°×É«±³¾°
+          scale: 2, // æé«˜åˆ†è¾¨ç‡
+          useCORS: true, // å…è®¸è·¨åŸŸå›¾ç‰‡
+          backgroundColor: '#ffffff', // è®¾ç½®ç™½è‰²èƒŒæ™¯
         });
         
-        // ½«»­²¼×ª»»ÎªÍ¼Æ¬URL
+        // å°†ç”»å¸ƒè½¬æ¢ä¸ºå›¾ç‰‡URL
         const imageUrl = canvas.toDataURL('image/png');
         
-        // ´´½¨ÏÂÔØÁ´½Ó
+        // åˆ›å»ºä¸‹è½½é“¾æ¥
         const link = document.createElement('a');
         link.href = imageUrl;
-        link.download = `Ò³Ãæ${currentPage + 1}_${pages[currentPage].title}.png`;
+        link.download = `é¡µé¢${currentPage + 1}_${pages[currentPage].title}.png`;
         
-        // Ä£Äâµã»÷ÏÂÔØ
+        // æ¨¡æ‹Ÿç‚¹å‡»ä¸‹è½½
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
         
-        console.log('Í¼Æ¬±£´æ³É¹¦');
+        console.log('å›¾ç‰‡ä¿å­˜æˆåŠŸ');
       } catch (error) {
-        console.error('±£´æÍ¼Æ¬Ê§°Ü:', error);
+        console.error('ä¿å­˜å›¾ç‰‡å¤±è´¥:', error);
       }
     }
   };
@@ -82,12 +82,12 @@ export default function App() {
             className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow hover:shadow-md transition-shadow disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronLeft className="w-5 h-5" />
-            ÉÏÒ»Ò³
+            ä¸Šä¸€é¡µ
           </button>
           
           <div className="flex items-center gap-4">
             <span className="text-sm text-slate-600">
-              Ò³Âë: {currentPage + 1} / {pages.length}
+              é¡µç : {currentPage + 1} / {pages.length}
             </span>
             <div className="flex gap-2">
               {pages.map((_, index) => (
@@ -107,7 +107,7 @@ export default function App() {
             disabled={currentPage === pages.length - 1}
             className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow hover:shadow-md transition-shadow disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            ÏÂÒ»Ò³
+            ä¸‹ä¸€é¡µ
             <ChevronRight className="w-5 h-5" />
           </button>
         </div>
@@ -118,21 +118,21 @@ export default function App() {
         </div>
 
         {/* Action Buttons */}
-        <div className="mt-6 flex justify-center gap-4">
+        {/* <div className="hidden mt-6 flex justify-center gap-4">
           <button
             onClick={handlePrint}
             className="px-6 py-3 bg-orange-500 text-white rounded-lg shadow-lg hover:bg-orange-600 transition-colors flex items-center gap-2"
           >
-            ´òÓ¡ÊÖ²á
+            æ‰“å°æ‰‹å†Œ
           </button>
           <button
             onClick={saveAsImage}
             className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-lg hover:bg-blue-600 transition-colors flex items-center gap-2"
           >
             <Download className="w-5 h-5" />
-            Áí´æÎªÍ¼Æ¬
+            å¦å­˜ä¸ºå›¾ç‰‡
           </button>
-        </div>
+        </div> */}
       </div>
 
       {/* Print Version - All Pages */}
@@ -163,16 +163,16 @@ export default function App() {
           .bg-white {
             box-shadow: none !important;
           }
-          /* È·±£A4³ß´çÕıÈ· */
+          /* ç¡®ä¿A4å°ºå¯¸æ­£ç¡® */
           .bg-white.mx-auto {
             width: 794px !important;
             height: 1123px !important;
           }
-          /* È·±£ËùÓĞÄÚÈİ¶¼¿É¼û */
+          /* ç¡®ä¿æ‰€æœ‰å†…å®¹éƒ½å¯è§ */
           * {
             visibility: visible !important;
           }
-          /* ÒÆ³ı²»±ØÒªµÄ±ß¾àºÍÌî³ä */
+          /* ç§»é™¤ä¸å¿…è¦çš„è¾¹è·å’Œå¡«å…… */
           div {
             page-break-inside: avoid;
           }
