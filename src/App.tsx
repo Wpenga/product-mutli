@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Download } from 'lucide-react';
 import { useReactToPrint } from 'react-to-print';
+import html2canvas from 'html2canvas';
 import CoverPage from './components/CoverPage';
 import ProductOverview from './components/ProductOverview';
 import SpecsPage from './components/SpecsPage';
@@ -10,13 +11,14 @@ import InterfacePage from './components/InterfacePage';
 export default function App() {
   const [currentPage, setCurrentPage] = useState(0);
   const printRef = useRef<HTMLDivElement>(null);
+  const pageRef = useRef<HTMLDivElement>(null);
 
   const pages = [
-    { component: CoverPage, title: 'å°é¢' },
-    { component: ProductOverview, title: 'äº§å“ç‰¹æ€§' },
-    { component: SpecsPage, title: 'è§„æ ¼å‚æ•°' },
-    // { component: OptionalSpecsPage, title: 'é€‰é…é¡¹' },
-    { component: InterfacePage, title: 'æ¥å£è¯´æ˜' }
+    { component: CoverPage, title: '·âÃæ' },
+    { component: ProductOverview, title: '²úÆ·ÌØĞÔ' },
+    { component: SpecsPage, title: '¹æ¸ñ²ÎÊı' },
+    // { component: OptionalSpecsPage, title: 'Ñ¡ÅäÏî' },
+    { component: InterfacePage, title: '½Ó¿ÚËµÃ÷' }
   ];
 
   const nextPage = () => {
@@ -35,9 +37,39 @@ export default function App() {
 
   const handlePrint = useReactToPrint({
     content: () => printRef.current,
-    documentTitle: 'äº§å“å®£ä¼ æ‰‹å†Œ',
+    documentTitle: '²úÆ·Ğû´«ÊÖ²á',
     onAfterPrint: () => console.log('Print completed!'),
   });
+
+  const saveAsImage = async () => {
+    if (pageRef.current) {
+      try {
+        // ´´½¨Ò»¸öÁÙÊ±µÄ¸ß·Ö±æÂÊ»­²¼
+        const canvas = await html2canvas(pageRef.current, {
+          scale: 2, // Ìá¸ß·Ö±æÂÊ
+          useCORS: true, // ÔÊĞí¿çÓòÍ¼Æ¬
+          backgroundColor: '#ffffff', // ÉèÖÃ°×É«±³¾°
+        });
+        
+        // ½«»­²¼×ª»»ÎªÍ¼Æ¬URL
+        const imageUrl = canvas.toDataURL('image/png');
+        
+        // ´´½¨ÏÂÔØÁ´½Ó
+        const link = document.createElement('a');
+        link.href = imageUrl;
+        link.download = `Ò³Ãæ${currentPage + 1}_${pages[currentPage].title}.png`;
+        
+        // Ä£Äâµã»÷ÏÂÔØ
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        
+        console.log('Í¼Æ¬±£´æ³É¹¦');
+      } catch (error) {
+        console.error('±£´æÍ¼Æ¬Ê§°Ü:', error);
+      }
+    }
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-100 to-slate-200 py-8 px-4">
@@ -50,12 +82,12 @@ export default function App() {
             className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow hover:shadow-md transition-shadow disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronLeft className="w-5 h-5" />
-            ä¸Šä¸€é¡µ
+            ÉÏÒ»Ò³
           </button>
           
           <div className="flex items-center gap-4">
             <span className="text-sm text-slate-600">
-              é¡µç : {currentPage + 1} / {pages.length}
+              Ò³Âë: {currentPage + 1} / {pages.length}
             </span>
             <div className="flex gap-2">
               {pages.map((_, index) => (
@@ -75,23 +107,30 @@ export default function App() {
             disabled={currentPage === pages.length - 1}
             className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow hover:shadow-md transition-shadow disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            ä¸‹ä¸€é¡µ
+            ÏÂÒ»Ò³
             <ChevronRight className="w-5 h-5" />
           </button>
         </div>
 
         {/* A4 Page Container */}
-        <div className="bg-white shadow-2xl mx-auto" style={{ width: '794px', height: '1123px' }}>
+        <div ref={pageRef} className="bg-white shadow-2xl mx-auto" style={{ width: '794px', height: '1123px' }}>
           <CurrentPageComponent />
         </div>
 
-        {/* Print Button */}
-        <div className="mt-6 text-center">
+        {/* Action Buttons */}
+        <div className="mt-6 flex justify-center gap-4">
           <button
             onClick={handlePrint}
-            className="px-6 py-3 bg-orange-500 text-white rounded-lg shadow-lg hover:bg-orange-600 transition-colors"
+            className="px-6 py-3 bg-orange-500 text-white rounded-lg shadow-lg hover:bg-orange-600 transition-colors flex items-center gap-2"
           >
-            æ‰“å°æ‰‹å†Œ
+            ´òÓ¡ÊÖ²á
+          </button>
+          <button
+            onClick={saveAsImage}
+            className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-lg hover:bg-blue-600 transition-colors flex items-center gap-2"
+          >
+            <Download className="w-5 h-5" />
+            Áí´æÎªÍ¼Æ¬
           </button>
         </div>
       </div>
@@ -124,16 +163,16 @@ export default function App() {
           .bg-white {
             box-shadow: none !important;
           }
-          /* ç¡®ä¿A4å°ºå¯¸æ­£ç¡® */
+          /* È·±£A4³ß´çÕıÈ· */
           .bg-white.mx-auto {
             width: 794px !important;
             height: 1123px !important;
           }
-          /* ç¡®ä¿æ‰€æœ‰å†…å®¹éƒ½å¯è§ */
+          /* È·±£ËùÓĞÄÚÈİ¶¼¿É¼û */
           * {
             visibility: visible !important;
           }
-          /* ç§»é™¤ä¸å¿…è¦çš„è¾¹è·å’Œå¡«å…… */
+          /* ÒÆ³ı²»±ØÒªµÄ±ß¾àºÍÌî³ä */
           div {
             page-break-inside: avoid;
           }

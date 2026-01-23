@@ -25,12 +25,12 @@ export default function SpecsPage() {
     { category: '音频接口', value: '1×3.5mm 输入、1×卡农复合接口（配鹅颈麦）\n1×3.5mm 输出' },
     { category: '串口', value: '1×RS232控制接口' },
     { category: '网络接口', value: '2×RJ45 LAN 10M/100M/1000M 自适应以太网口\n1×RJ45 WAN' },
-    { category: '其他接口', value: '1×DCIN\n4×SIM卡座（2路可用，2路预留加电子开关）' }
+    { category: '其他接口', value: '1×DCIN\n4×SIM卡座（2路预留）' }
   ];
 
   const functionalSpecs = [
     { label: '视频会议', value: '内置中兴视频会议终端，支持SIP和H.323协议\n支持接入指挥大厅现有华为、中兴等品牌的MCU' },
-    { label: '音频矩阵', value: '内置音频矩阵，4进4出\n支持会议模式、PC模式快速切换' },
+    { label: '音频矩阵', value: '内置音频矩阵，4进4出' },
     { label: '定位系统', value: '单北斗定位' },
     { label: '摄像头', value: '内置1080P 摄像头' },
     { label: '音频输出', value: '内置扬声器' },
