@@ -6,90 +6,90 @@ export default function ProductOverview() {
   const features = [
     {
       icon: Cpu,
-      title: '�����ܴ�����',
-      // subtitle: 'ǿ������',
+      title: '高性能处理器',
+      // subtitle: '强劲计算',
       color: 'from-blue-500 to-blue-600',
       items: [
-        'intel i7������������ǿ��',
-        '16G�ڴ棬������������',
-        '1TB SSD���ٴ洢'
+        'intel i7处理器，性能强劲',
+        '16G内存，多任务处理流畅',
+        '1TB SSD高速存储'
       ]
     },
     {
       icon: Monitor,
-      title: '���������ʾ',
-      // subtitle: '��������',
+      title: '高清高亮显示',
+      // subtitle: '清晰可视',
       color: 'from-orange-500 to-orange-600',
       items: [
-        '15.6Ӣ��FHD (1920��1080)',
-        '1000 nits�����ȣ������¿���',
-        // '�����Կ�'
+        '15.6英寸FHD (1920×1080)',
+        '1000 nits高亮度，阳光下可视',
+        // '集成显卡'
       ]
     },
     {
       icon: Video,
-      title: '������Ƶ����',
-      // subtitle: 'Զ��Э��',
+      title: '中兴视频会议',
+      // subtitle: '远程协作',
       color: 'from-green-500 to-green-600',
       items: [
-        '����������Ƶ�����ն�',
-        '֧��SIP��H.323Э��',
-        // '�ɽ��뻪Ϊ�����˵�Ʒ��MCU'
+        '内置中兴视频会议终端',
+        '支持SIP和H.323协议',
+        // '可接入华为、中兴等品牌MCU'
       ]
     },
     {
       icon: Mic,
-      title: '��Ƶ����ϵͳ',
-      // subtitle: 'רҵ����',
+      title: '音频矩阵系统',
+      // subtitle: '专业音质',
       color: 'from-purple-500 to-purple-600',
       items: [
-        '������Ƶ����',
-        // // '֧�ֻ���ģʽ��PCģʽ�л�',
-        '1��3.5mm���롢��ũ��'
+        '内置音频矩阵',
+        // // '支持会议模式、PC模式切换',
+        '1×3.5mm输入、卡农口'
       ]
     },
     {
       icon: MapPin,
-      title: '������λϵͳ',
-      // subtitle: '��׼����',
+      title: '北斗定位系统',
+      // subtitle: '精准导航',
       color: 'from-red-500 to-red-600',
       items: [
-        '��������λ����׼����',
-        '����1080P����ͷ',
-        // '�����ڻ���Ӧ��ָ�ӳ���'
+        '单北斗定位，精准导航',
+        '内置1080P摄像头',
+        // '适用于户外应急指挥场景'
       ]
     },
     {
       icon: Wifi,
-      title: '����������',
-      // subtitle: 'ȫ�渲��',
+      title: '多网络连接',
+      // subtitle: '全面覆盖',
       color: 'from-indigo-500 to-indigo-600',
       items: [
-        '2��RJ45 LAN + 1��RJ45 WAN',
-        'WIFI��������',
-        '5G���磬�߱�����AP����'
+        '2×RJ45 LAN + 1×RJ45 WAN',
+        'WIFI无线连接',
+        '5G网络，具备无线AP功能'
       ]
     },
     {
       icon: Shield,
-      title: '�ӹ̷������',
-      // subtitle: '���ÿɿ�',
+      title: '加固防护设计',
+      // subtitle: '耐用可靠',
       color: 'from-teal-500 to-teal-600',
       items: [
-        'IP67�����ȼ���������ˮ',
-        // '�����¶ȣ�-10�� ~ +50��',
-        // '�ߴ磺466.9��371.4��174.9mm'
+        'IP67防护等级，防尘防水',
+        // '工作温度：-10℃ ~ +50℃',
+        // '尺寸：466.9×371.4×174.9mm'
       ]
     },
     {
       icon: Battery,
-      title: '�־���������',
-      // subtitle: '��ʱ����',
+      title: '持久续航能力',
+      // subtitle: '长时工作',
       color: 'from-amber-500 to-amber-600',
       items: [
         'AC 220V/DC 12V',
-        '����25000mAh��أ�����7Сʱ',
-        '����Ӧ������'
+        '内置25000mAh电池，续航7小时',
+        '满足应急需求'
       ]
     }
   ];
@@ -100,8 +100,8 @@ export default function ProductOverview() {
       <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white px-12 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-3xl font-bold">DP-1000V ��Я�ƶ�Ӧ��ָ����</h1>
-            <p className="text-lg opacity-90">��Ʒ���Ը���</p>
+            <h1 className="text-3xl font-bold">DP-1000V 便携移动应急指挥箱</h1>
+            <p className="text-lg opacity-90">产品特性概览</p>
           </div>
           <div className="text-5xl opacity-20 font-bold">02</div>
         </div>
@@ -115,7 +115,7 @@ export default function ProductOverview() {
             <div className="bg-white rounded-xl py-1 px-6 shadow border border-slate-150 mb-4 h-full">
               <img 
                 src={bSideImage} 
-                alt="��Я�ƶ�Ӧ��ָ����" 
+                alt="便携移动应急指挥箱" 
                 className="mx-auto object-contain"
                 width="300" 
                 height="350"
@@ -126,8 +126,8 @@ export default function ProductOverview() {
           {/* Middle Column - Description */}
           <div className="col-span-4">
             <div className="bg-gradient-to-r from-blue-600 to-blue-500 text-white p-5 rounded-xl shadow h-full flex flex-col justify-center">
-              <h3 className="text-xl font-bold mb-2">רҵӦ��ָ��ƽ̨</h3>
-              <p className="text-sm opacity-90">������Ƶ���顢��Ƶ���󡢶��������ӣ�ΪӦ��ָ���ṩȫ��λ�������</p>
+              <h3 className="text-xl font-bold mb-2">专业应急指挥平台</h3>
+              <p className="text-sm opacity-90">集成视频会议、音频矩阵、多网络连接，为应急指挥提供全方位解决方案</p>
             </div>
           </div>
 
@@ -149,7 +149,7 @@ export default function ProductOverview() {
                   <ul className="space-y-0.5">
                     {features[0].items.map((item, idx) => (
                       <li key={idx} className="text-xs text-slate-600 leading-snug flex items-start gap-1">
-                        <span className="text-orange-500 mt-0.5">?</span>
+                        <span className="text-orange-500 mt-0.5">·</span>
                         <span className="flex-1">{item}</span>
                       </li>
                     ))}
@@ -178,7 +178,7 @@ export default function ProductOverview() {
                     <ul className="space-y-0.5">
                       {feature.items.map((item, idx) => (
                         <li key={idx} className="text-xs text-slate-600 leading-snug flex items-start gap-1">
-                          <span className="text-orange-500 mt-0.5">?</span>
+                          <span className="text-orange-500 mt-0.5">·</span>
                           <span className="flex-1">{item}</span>
                         </li>
                       ))}
@@ -195,12 +195,12 @@ export default function ProductOverview() {
       <div className="px-12 py-4 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-sm">��Я�ƶ�Ӧ��ָ����</p>
-            <p className="text-xs opacity-75">DP-1000V ��Ʒ����</p>
+            <p className="text-sm">便携移动应急指挥箱</p>
+            <p className="text-xs opacity-75">DP-1000V 产品特性</p>
           </div>
           <div className="text-right">
-            <p className="text-sm">רҵӦ��ָ��</p>
-            <p className="text-xs opacity-75">�� 2 ҳ</p>
+            <p className="text-sm">专业应急指挥</p>
+            <p className="text-xs opacity-75">第 2 页</p>
           </div>
         </div>
       </div>
